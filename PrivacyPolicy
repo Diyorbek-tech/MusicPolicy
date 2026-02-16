@@ -1,0 +1,38 @@
+Privacy Policy for Xirgoyi Chrome Extension
+Last Updated: February 16, 2026
+
+This Privacy Policy describes how the Xirgoyi Chrome extension collects, uses, and handles your data.
+
+1. Data Collection and Usage
+
+Personal Information: Xirgoyi does not collect, store, or transmit any personally identifiable information (PII) to external servers.
+
+Storage Permission: We use the chrome.storage API to locally save your preferences, such as volume levels, the last played track, and your "Favorites" list. This data stays on your device.
+
+Identity Permission: If enabled, the identity permission is used solely to allow you to sync your music preferences and playlists across different devices using your Google Account.
+
+Offscreen Permission: This is used only to ensure continuous audio playback when the extension popup is closed.
+
+2. Data Sharing
+We do not sell, trade, or share any user data with third parties. All data processed by the extension is for the sole purpose of providing the music player functionality.
+
+3. Changes to This Policy
+We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated date.
+
+Maxfiylik Siyosati (O'zbekcha talqini)
+Oxirgi yangilanish: 16-fevral, 2026-yil
+
+Ushbu Maxfiylik siyosati Xirgoyi Chrome kengaytmasining foydalanuvchi ma'lumotlari bilan qanday ishlashini tushuntiradi.
+
+1. Ma'lumotlarni yig'ish va foydalanish
+
+Shaxsiy ma'lumotlar: Xirgoyi kengaytmasi hech qanday shaxsiy ma'lumotlarni yig'maydi va tashqi serverlarga uzatmaydi.
+
+Xotira (Storage): Biz chrome.storage API'dan faqat sizning sozlamalaringizni (ovoz balandligi, oxirgi eshitilgan tarona va "Sevimli" musiqalar ro'yxati) qurilmangizda saqlash uchun foydalanamiz.
+
+Identifikatsiya (Identity): Ushbu ruxsat faqat sizning pleylistlaringizni Google akkauntingiz orqali turli qurilmalarda sinxronizatsiya qilish uchun ishlatiladi.
+
+Fon rejimi (Offscreen): Kengaytma oynasi yopilganda musiqa to'xtab qolmasligini ta'minlash uchun xizmat qiladi.
+
+2. Ma'lumotlarni almashish
+Biz foydalanuvchi ma'lumotlarini uchinchi tomonlarga sotmaymiz va ulashmaymiz.
